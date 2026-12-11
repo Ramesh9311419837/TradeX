@@ -1,0 +1,71 @@
+
+# ==============================
+# Environment variables and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ==============================
+# Frontend - Next.js / Node.js
+# ==============================
+node_modules/
+.next/
+out/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==============================
+# C++ compiled files
+# ==============================
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+*.so
+*.pdb
+
+# ==============================
+# Build directories
+# ==============================
+build/
+cmake-build-*/
+dist/
+
+# ==============================
+# Python generated files
+# ==============================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ==============================
+# Local database files and backups
+# Keep .sql schema and setup scripts
+# ==============================
+*.db
+*.sqlite3
+*.bak
+*.dump
+
+# ==============================
+# Editor and operating system files
+# ==============================
+.vscode/
+.DS_Store
+Thumbs.db
+
+
+# Local database backups
+/tradex_db_backup.sql
+/tradex_db_tidb.sql
+
+# Temporary executable backups
+*.exe~
